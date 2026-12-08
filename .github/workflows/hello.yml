@@ -1,0 +1,22 @@
+# workflow
+#should have name
+name: Hello
+#on tells when the workflow should run
+on:   
+  workflow_dispatch: 
+#job tell what the workflow should do
+#jobs
+#should be inside the workflow
+jobs:
+  say-helllo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: say hellow to everyone
+        run: echo "hello dosto" 
+      
+
+#steps
+#should be inside the job
+
+#actions
+#should be inside the step
