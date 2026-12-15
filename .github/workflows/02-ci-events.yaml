@@ -1,10 +1,11 @@
 name: "02 understanding events"
-on: push:
-    workflow_dispatch:
-    pull_request:
-    schedule:
-      - cron: '*/7 * * * *'
-      
+on:
+  push:
+  workflow_dispatch:
+  pull_request:
+  schedule:
+    - cron: '*/7 * * * *'
+
 jobs:
   event-info-job:
     runs-on: ubuntu-latest
