@@ -1,0 +1,13 @@
+name: "02 understanding events"
+on: push:
+    workflow_dispatch:
+    pull_request:
+    schedule:
+      - cron: '*/7 * * * *'
+      
+jobs:
+  event-info-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Print trigger event
+        run: echo "my trigger event is ${{ github.event_name }} event"
